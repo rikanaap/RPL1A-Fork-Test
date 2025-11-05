@@ -1,0 +1,22 @@
+"""Diva Cindy Siahaan
+2504607
+1A RPL"""
+
+maxLogin = 3
+login = 0
+
+while login < maxLogin:
+    print("Silahkan Login!\n")
+    usn = input("Masukkan Username: ")
+    pw = input("Masukkan Password: ")
+    if pw == "Latihan":
+        print("Login Berhasil! Selamat datang di Laboratorium Komputer SMAN 2 Harapan!")
+        break
+        
+    else:
+        login += 1
+        sisa = maxLogin - login
+        if sisa > 0:
+            print(f"Login Salah! Kesempatan tersisa {sisa} kali lagi.\n")
+        else: 
+            print("Akses ditolak. Kesempatan anda sudah habis!")
