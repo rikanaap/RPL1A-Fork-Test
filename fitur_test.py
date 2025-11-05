@@ -1,0 +1,2 @@
+print("Akbar")
+
